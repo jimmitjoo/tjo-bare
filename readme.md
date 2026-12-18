@@ -1,6 +1,13 @@
 # Tjo Skeleton
 
-![Tjo Logo](https://raw.githubusercontent.com/jimmitjoo/tjo-bare/main/public/images/tjo-logo.webp)
+> [!WARNING]
+> **Deprecated and archived.** Since Tjo v0.15.0, the project skeleton ships
+> embedded inside the `tjo` CLI in [jimmitjoo/tjo](https://github.com/jimmitjoo/tjo)
+> (`cmd/tjo/skeleton/`). This repository is kept read-only so older CLI releases
+> (`<= v0.14`) do not break. Use `go install github.com/jimmitjoo/tjo/cmd/tjo@latest`
+> and `tjo new myapp` instead.
+
+![Tjo Logo](public/images/tjo-logo.webp)
 
 Minimal starting point for Tjo applications.
 
